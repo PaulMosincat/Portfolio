@@ -1,65 +1,32 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>RISC-V Mastermind Game | Paul Mosincat</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles.css">
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Home">PM</a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="../index.html#work">About</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../experience.html">Experience</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main class="project-page">
-      <a class="back-link" href="../index.html#projects">Back to projects</a>
-      <p class="section-kicker">Assembly / Systems</p>
-      <h1>RISC-V Mastermind Game</h1>
-<a class="back-link" href="https://github.com/PaulMosincat/RISC-V-Mastermind-Game">View source on GitHub ↗</a>
-      <p class="lead">
-        Developed a console-based Mastermind game in RISC-V assembly using the
-        RARS simulator.
-      </p>
-
-      <section class="project-details" aria-label="Project details">
-        <article class="detail-block">
-          <h2>Overview</h2>
-          <p>
-            Implemented random code generation, input validation, and feedback
-            logic using low-level programming concepts.
-          </p>
-          <p>
-            The project required breaking a familiar game into small assembly
-            routines and carefully tracking program state through registers,
-            memory, branches, and simulator output.
-          </p>
-        </article>
-        <article class="detail-block">
-          <h2>What It Shows</h2>
-          <ul>
-            <li>Register management, branching, and memory operations.</li>
-            <li>Systems-level debugging and problem solving.</li>
-            <li>Ability to build interactive logic in a constrained environment.</li>
-          </ul>
-        </article>
-        <article class="detail-block">
-          <h2>Skills Used</h2>
-          <p>
-            RISC-V assembly, RARS, branching, memory operations, input handling,
-            debugging, and structured low-level logic.
-          </p>
-        </article>
-      </section>
-    </main>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RISC-V Mastermind | Paul Mosincat</title>
+<link rel="stylesheet" href="../arcade.css?v=3">
+<script defer src="../script.js?v=3"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap bar">
+<a class="logo" href="../index.html" aria-label="PM — Paul Mosincat home"><i></i>PM</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" class="parent">Projects</a><a href="../experience.html">Experience</a><a href="../skills.html">Skills</a></nav>
+<a class="contact" href="#contact">Contact</a>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="wrap block story">
+<a class="inline" href="../projects.html">← All projects</a>
+<h1>RISC-V Mastermind</h1>
+<p class="lead">The player gets ten attempts to identify a four-digit code. Each digit comes from 1 through 6 and the secret contains no repeats. The program has to separate a correct position from a correct digit in the wrong position.</p>
+<section class="toolbox"><h2>Tools and methods</h2><p>RISC-V assembly and the RARS simulator</p></section>
+<h2>My approach</h2><p>I wrote the random code generator, input validation and feedback loop in assembly. I used registers and branches to track positions, compare digits and decide when to ask for another guess.</p>
+<h2>Checking the feedback</h2><p>For example, with a secret of 1234, a guess of 1325 earns one black peg for the 1 and two white pegs for the 3 and 2. That distinction is the key to checking the scoring routine. Invalid input also needs a separate path from a valid but incorrect guess.</p><div class="actions"><a href="https://github.com/PaulMosincat/RISC-V-Mastermind-Game" target="_blank" rel="noopener noreferrer">View source on GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div></article>
+</main>
+<footer id="contact" tabindex="-1"><div class="wrap">
+<h2>Let's connect</h2>
+<p>I'm seeking internships in R&amp;D, embedded software, industrial automation, systems testing and energy technology.</p>
+<div class="actions"><a href="https://www.linkedin.com/in/paul-mosincat-iit/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/PaulMosincat" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a href="#main">Back to top ↑</a></div>
+<p class="hint">Links marked ↗ open in a new tab. For accessibility feedback or an alternate format, message me on LinkedIn.</p>
+</div></footer>
+</body></html>

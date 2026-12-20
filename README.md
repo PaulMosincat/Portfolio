@@ -1,9 +1,14 @@
 # Paul Mosincat | Chicago Arcade
 
-[Live portfolio](https://paulmosincat.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/paul-mosincat-iit/)
+[Portfolio](https://paulmosincat.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/paul-mosincat-iit/)
 
-Static HTML, CSS and JavaScript. Open index.html to preview locally. The home page uses arcade.css and script.js. Experience and project pages share styles.css.
+Serve the repository root with a static HTTP server to preview the site and captions. There is no build step.
 
-The skyline, custom lettering and train come from my Chicago Arcade GitHub banner. The train uses CSS animation with a pause control and respects reduced motion preferences.
+- index.html introduces my background and interests.
+- projects.html filters eight case studies in projects/.
+- experience.html contains seven expandable entries with tools and methods.
+- skills.html covers software, hardware, research and training.
 
-Project cards link to eight case studies. Filter by hardware, software or research. The experience timeline expands to show my contributions, with photos and additional roles on experience.html.
+All pages use arcade.css and script.js. The train is paused when reduced motion is preferred. Internal navigation stays in the current tab. Project cards, external websites and supporting files open separately with visible and screen-reader notices.
+
+Accessibility checks include axe-core, keyboard navigation, focus, reduced motion, responsive layouts and caption loading. Automated checks alone cannot establish WCAG conformance. The original PDFs, slides and standalone recording have not been independently audited. The budget project page includes English captions and a written walkthrough.
