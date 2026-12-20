@@ -1,0 +1,13 @@
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.viewer figure img{max-height:none;border-radius:8px}
+.viewer figure a{display:block}
+.viewer figcaption{margin:10px 0 16px;color:var(--muted)}
+.viewer nav{gap:10px;justify-content:space-between;flex-wrap:wrap;margin:14px 0}
+.viewer button{min-height:44px;border:1px solid #8288a5;border-radius:5px;padding:6px 14px;font-weight:600}
+.viewer button:hover{color:var(--ice);border-color:var(--ice)}
+.viewer output{color:var(--ice);font-weight:600}
+.viewer dialog{background:#0a0d25;color:#fff;border:1px solid #535e86;padding:14px;width:fit-content;max-width:96vw;max-height:98dvh}
+.viewer dialog::backdrop{background:#030515ed}
+.viewer dialog img{display:block;max-height:76dvh;max-width:90vw;margin:auto}
+.viewer dialog nav{justify-content:center}
+@media(max-width:600px){.gallery{grid-template-columns:1fr}.viewer button{font-size:14px;padding:5px 9px}.viewer output{font-size:14px}}
