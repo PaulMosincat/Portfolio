@@ -852,3 +852,13 @@ h3 {
     font-size: 4.8rem;
   }
 }
+
+/* Match the Chicago Arcade home page. */
+:root{--accent:#79efe7;--accent-2:#ffab8e;--text:#fff4e2;--muted:#c1c5dc;--bg:#090b1d;--panel-solid:#10132b}
+body{background:#090b1d}
+.site-header,.experience-item,.detail-block{background:#10132b;border-color:#303354}
+.brand,.section-kicker,.project-type,.back-link{font-family:Consolas,monospace;color:#79efe7}
+.project-page h1,.experience-hero h1{color:#ffcfac;font-size:clamp(2rem,5vw,4rem)}
+.project-page,.experience-page{overflow-wrap:anywhere}
+.project-details,.project-details *{min-width:0}.project-details{grid-template-columns:minmax(0,1fr)}
+.process-media,.media-grid,.media-card,.project-page>*{min-width:0}.process-media{grid-template-columns:minmax(0,1fr)}.media-card{margin:0}.artifact-preview{max-width:100%}

@@ -1,27 +1,9 @@
-# Paul Mosincat Portfolio
+# Paul Mosincat | Chicago Arcade
 
-A personal portfolio website showcasing my background, technical skills, projects, and experience in computer science, systems, infrastructure, automation, and applied technology.
+[Live portfolio](https://paulmosincat.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/paul-mosincat-iit/)
 
-## Pages
+Static HTML, CSS and JavaScript. Open index.html to preview locally. The home page uses arcade.css and script.js. Experience and project pages share styles.css.
 
-- `index.html` - Home page with about, skills, projects, and contact
-- `experience.html` - Work experience, technical learning, and service roles
-- `projects/` - Individual project detail pages
+The skyline, custom lettering and train come from my Chicago Arcade GitHub banner. The train uses CSS animation with a pause control and respects reduced motion preferences.
 
-## Built With
-
-- HTML
-- CSS
-- JavaScript
-
-## Sections
-
-- About Me
-- Technical Skills
-- Projects
-- Experience
-- Contact
-
-## Contact
-
-LinkedIn: https://www.linkedin.com/in/paul-mosincat-iit
+Project cards link to eight case studies. Filter by hardware, software or research. The experience timeline expands to show my contributions, with photos and additional roles on experience.html.
