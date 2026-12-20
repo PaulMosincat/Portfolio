@@ -5,7 +5,7 @@
 Serve the repository root with a static HTTP server to preview the site and captions. There is no build step.
 
 - index.html introduces my background and interests.
-- projects.html filters eight case studies in projects/.
+- projects.html filters ten case studies in projects/.
 - experience.html contains seven expandable entries with tools and methods.
 - skills.html covers software, hardware, research and training.
 
