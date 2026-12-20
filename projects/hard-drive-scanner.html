@@ -3,36 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drive inventory scanner | Paul Mosincat</title>
+<title>Drive Inventory Scanner | Paul Mosincat</title>
 <link rel="stylesheet" href="../arcade.css?v=3">
-<script defer src="../script.js?v=3"></script>
+<script defer src="../script.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header><div class="wrap bar">
 <a class="logo" href="../index.html" aria-label="PM — Paul Mosincat home"><i></i>PM</a>
 <nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" class="parent">Projects</a><a href="../experience.html">Experience</a><a href="../skills.html">Skills</a></nav>
-<a class="contact" href="#contact">Contact</a>
+<a class="contact" href="../index.html#contact">Contact</a>
 </div></header>
 <main id="main" tabindex="-1">
 <article class="wrap block story">
-<a class="inline" href="../projects.html">← All projects</a>
-<h1>Drive inventory scanner</h1>
+<a class="inline" href="../projects.html">← All Projects</a>
+<h1>Drive Inventory Scanner</h1>
 <p class="lead">Different drive manufacturers put serial numbers, part numbers and firmware identifiers in different places. A readable barcode can still contain the wrong identifier for an inventory record.</p>
-<section class="toolbox"><h2>Tools and methods</h2><p>Python, OpenCV, Tesseract OCR, Pyzbar, ZXing-C++, SQLite, Raspberry Pi and camera module</p></section>
-<h2>My approach</h2><p>I used OpenCV to process camera images, Pyzbar and ZXing-C++ to decode barcodes, and Tesseract to read printed text. Python brings those results together and checks for duplicate records before storing the inventory in SQLite.</p>
-<h2>Testing on real drives</h2><p>I tested more than 80 enterprise drives. Faded text and damaged labels made automatic identification unreliable in some cases, so I added a manual review step. An operator can correct the identifier and search the stored records.</p><div class="photos"><figure class="media-card">
+<section class="toolbox"><h2>Tools and Methods</h2><p>Python, OpenCV, Tesseract OCR, Pyzbar, ZXing-C++, SQLite, Raspberry Pi and camera module</p></section>
+<h2>My Approach</h2><p>I used OpenCV to process camera images, Pyzbar and ZXing-C++ to decode barcodes, and Tesseract to read printed text. Python brings those results together and checks for duplicate records before storing the inventory in SQLite.</p>
+<h2>Testing on Real Drives</h2><p>I tested more than 80 enterprise drives. Faded text and damaged labels made automatic identification unreliable in some cases, so I added a manual review step. An operator can correct the identifier and search the stored records.</p><div class="photos"><figure class="media-card">
               <img src="../assets/projects/scanner-raspberry-pi.jpg" alt="Raspberry Pi hardware setup for the hard drive scanner project">
               <figcaption>Prototype scanning setup used while developing the inventory workflow.</figcaption>
             </figure><figure class="media-card">
               <img src="../assets/projects/scanner-camera-module.jpg" alt="Camera module mounted for the hard drive scanner project">
               <figcaption>Camera module and prototype mount for capturing drive information.</figcaption>
-            </figure></div><div class="actions"><a href="https://github.com/PaulMosincat/Hard-Drive-Barcode-Scanner" target="_blank" rel="noopener noreferrer">View source on GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div></article>
+            </figure></div><div class="actions"><a href="https://github.com/PaulMosincat/Hard-Drive-Barcode-Scanner" target="_blank" rel="noopener noreferrer">View Source on GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div></article>
 </main>
-<footer id="contact" tabindex="-1"><div class="wrap">
-<h2>Let's connect</h2>
-<p>I'm seeking internships in R&amp;D, embedded software, industrial automation, systems testing and energy technology.</p>
-<div class="actions"><a href="https://www.linkedin.com/in/paul-mosincat-iit/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/PaulMosincat" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a href="#main">Back to top ↑</a></div>
-<p class="hint">Links marked ↗ open in a new tab. For accessibility feedback or an alternate format, message me on LinkedIn.</p>
-</div></footer>
 </body></html>

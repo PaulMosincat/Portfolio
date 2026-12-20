@@ -5,28 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RISC-V Tetris | Paul Mosincat</title>
 <link rel="stylesheet" href="../arcade.css?v=3">
-<script defer src="../script.js?v=3"></script>
+<script defer src="../script.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header><div class="wrap bar">
 <a class="logo" href="../index.html" aria-label="PM — Paul Mosincat home"><i></i>PM</a>
 <nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" class="parent">Projects</a><a href="../experience.html">Experience</a><a href="../skills.html">Skills</a></nav>
-<a class="contact" href="#contact">Contact</a>
+<a class="contact" href="../index.html#contact">Contact</a>
 </div></header>
 <main id="main" tabindex="-1">
 <article class="wrap block story">
-<a class="inline" href="../projects.html">← All projects</a>
+<a class="inline" href="../projects.html">← All Projects</a>
 <h1>RISC-V Tetris</h1>
 <p class="lead">A falling piece can move only when the proposed position fits inside the board and avoids occupied cells. I built the game loop in assembly so each of those decisions is explicit.</p>
-<section class="toolbox"><h2>Tools and methods</h2><p>RISC-V assembly, RARS simulator and keyboard input</p></section>
-<h2>My approach</h2><p>I used registers and memory to track the active piece and settled cells. Movement and rotation require checking candidate positions before updating the board. Once a piece lands, the program checks for full rows.</p>
-<h2>Updating the board</h2><p>Clearing a row changes the state used by the next collision check. Separating the moving piece from the stored board helped me reason about when a temporary position should become permanent.</p><div class="actions"><a href="https://github.com/PaulMosincat/RISC-V-Tetris" target="_blank" rel="noopener noreferrer">View source on GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div></article>
+<section class="toolbox"><h2>Tools and Methods</h2><p>RISC-V assembly, RARS simulator and keyboard input</p></section>
+<h2>My Approach</h2><p>I used registers and memory to track the active piece and settled cells. Movement and rotation require checking candidate positions before updating the board. Once a piece lands, the program checks for full rows.</p>
+<h2>Updating the Board</h2><p>Clearing a row changes the state used by the next collision check. Separating the moving piece from the stored board helped me reason about when a temporary position should become permanent.</p><div class="actions"><a href="https://github.com/PaulMosincat/RISC-V-Tetris" target="_blank" rel="noopener noreferrer">View Source on GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div></article>
 </main>
-<footer id="contact" tabindex="-1"><div class="wrap">
-<h2>Let's connect</h2>
-<p>I'm seeking internships in R&amp;D, embedded software, industrial automation, systems testing and energy technology.</p>
-<div class="actions"><a href="https://www.linkedin.com/in/paul-mosincat-iit/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/PaulMosincat" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a href="#main">Back to top ↑</a></div>
-<p class="hint">Links marked ↗ open in a new tab. For accessibility feedback or an alternate format, message me on LinkedIn.</p>
-</div></footer>
 </body></html>

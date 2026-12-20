@@ -26,7 +26,7 @@ if (filters) {
       if (!card.hidden) total++;
     }
     document.querySelector('#count').textContent =
-      total + ' projects · Each project opens in a new tab.';
+      total + ' projects shown.';
   };
 }
 function followSection() {
