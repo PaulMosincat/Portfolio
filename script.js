@@ -38,3 +38,23 @@ function followSection() {
 }
 followSection();
 window.addEventListener('hashchange',followSection);
+
+const preview = document.querySelector('.preview');
+if (preview) {
+  const stops = [...document.querySelectorAll('.rail details')];
+  function showRole(stop) {
+    const summary = stop.querySelector('summary');
+    for (const item of stops) item.classList.toggle('current', item === stop);
+    preview.querySelector('small').textContent = summary.querySelector('small').textContent;
+    preview.querySelector('h2').textContent = summary.querySelector('strong').textContent;
+    preview.querySelector('strong').textContent = summary.querySelector('span').textContent;
+    preview.querySelector('p').textContent = summary.querySelector('.brief').textContent;
+    preview.hidden = false;
+  }
+  for (const stop of stops) {
+    stop.addEventListener('pointerenter', () => showRole(stop));
+    stop.addEventListener('focusin', () => showRole(stop));
+    stop.addEventListener('toggle', () => { if (stop.open) showRole(stop); });
+  }
+  showRole(stops.find(stop => stop.open) || stops[0]);
+}
